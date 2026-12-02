@@ -1,0 +1,6 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="170" height="170" viewBox="0 0 170 170" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="SVG">
+<path id="Vector" d="M10 50V20C10 17.3478 11.0536 14.8043 12.9289 12.9289C14.8043 11.0536 17.3478 10 20 10H50M120 10H150C152.652 10 155.196 11.0536 157.071 12.9289C158.946 14.8043 160 17.3478 160 20V50M160 120V150C160 152.652 158.946 155.196 157.071 157.071C155.196 158.946 152.652 160 150 160H120M50 160H20C17.3478 160 14.8043 158.946 12.9289 157.071C11.0536 155.196 10 152.652 10 150V120" stroke-width="4" stroke-linecap="round" stroke="#2E9E5B"/>
+<path id="Vector_2" d="M30 85H140" stroke-width="2" stroke-linecap="round" stroke="#9BD3AE"/>
+</g>
+</svg>
